@@ -2,7 +2,7 @@
 
 We are currently preparing the LA-ICP-MS elemental mapping software archive and web content for **LA Map Studio Atlas**. The official release will be published here once preparations are complete.
 
-**Maintainer:** HoSun Lee (Core Research Facilities, Pusan National University)
+**Maintainer:** Hosun Lee (Core Research Facilities, Pusan National University)
 
 ## License & Scope
 
